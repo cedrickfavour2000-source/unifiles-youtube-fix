@@ -1,6 +1,6 @@
 {
-  "name": "unifiles-youtube",
-  "version": "4.0.0",
+  "name": "unifiles-youtube-fix",
+  "version": "4.0.1",
   "description": "Regular YouTube provider for the UniFiles JavaScript plugin API",
   "private": true,
   "type": "module",

@@ -1,7 +1,7 @@
 {
-  "id": "youtube",
-  "name": "YouTube",
-  "version": "4.0.0",
+  "id": "youtube-fix",
+  "name": "YouTube (Fixed)",
+  "version": "4.0.1",
   "apiVersion": 3,
   "capabilities": [
     "http"
@@ -27,6 +27,6 @@
     "lh3.googleusercontent.com",
     "yt3.googleusercontent.com"
   ],
-  "entry": "https://github.com/monokaijs/unifiles-youtube/releases/download/v4.0.0/youtube.js",
-  "sha256": "712bcd742eca09d284786ac26b8af090693d6d6c6df9140910f1e10e68ee5476"
+  "entry": "https://github.com/cedrickfavour2000-source/unifiles-youtube-fix/releases/download/v4.0.1/youtube.js",
+  "sha256": "aaa0f6fdd75abc9167250810d98476bda6277e250ba6ebb983d74a241c93e691"
 }

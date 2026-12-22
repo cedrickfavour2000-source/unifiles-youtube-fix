@@ -18,3 +18,12 @@ Requires UniFiles with media plugin API v3. For an existing installation, use **
 Choose **Watch** for video or **Listen** for audio playback, queues, and background listening.
 
 For YouTube Music, use [unifiles-youtube-music](https://github.com/monokaijs/unifiles-youtube-music). You can install both sources together.
+
+## Fixed fork (2026-12-22)
+
+Patched by cedrickfavour2000-source. Upstream: https://github.com/monokaijs/unifiles-youtube (MIT, all credit to monokaijs).
+YouTube stopped returning direct audio URLs to the plain ANDROID InnerTube client, so playback failed with
+"YouTube did not provide a supported direct audio stream". This fork tries ANDROID_VR, IOS, ANDROID and
+TVHTML5_SIMPLY in turn and falls back to the IOS HLS manifest. Installs side by side with the official plugin.
+
+Install: https://github.com/cedrickfavour2000-source/unifiles-youtube-fix/releases/latest/download/manifest.json

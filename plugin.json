@@ -1,7 +1,7 @@
 {
-  "id": "youtube",
-  "name": "YouTube",
-  "version": "4.0.0",
+  "id": "youtube-fix",
+  "name": "YouTube (Fixed)",
+  "version": "4.0.1",
   "apiVersion": 3,
   "capabilities": [
     "http"
