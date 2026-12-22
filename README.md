@@ -21,7 +21,7 @@ For YouTube Music, use [unifiles-youtube-music](https://github.com/monokaijs/uni
 
 ## Fixed fork (2026-12-22)
 
-Patched by cedrickfavour2000-source. Upstream: https://github.com/monokaijs/unifiles-youtube (MIT, all credit to monokaijs).
+Patched by cedrickfavour2000-source. v4.0.2 adds VISIONOS/MWEB clients, visitorData, ATV/OMV counterpart retry and a per-client diagnostic error. Upstream: https://github.com/monokaijs/unifiles-youtube (MIT, all credit to monokaijs).
 YouTube stopped returning direct audio URLs to the plain ANDROID InnerTube client, so playback failed with
 "YouTube did not provide a supported direct audio stream". This fork tries ANDROID_VR, IOS, ANDROID and
 TVHTML5_SIMPLY in turn and falls back to the IOS HLS manifest. Installs side by side with the official plugin.
