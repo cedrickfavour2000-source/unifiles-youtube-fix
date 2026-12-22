@@ -1,7 +1,7 @@
 {
   "id": "youtube-fix",
-  "name": "YouTube (Fixed 4.0.5)",
-  "version": "4.0.5",
+  "name": "Jinn Video",
+  "version": "4.0.6",
   "apiVersion": 3,
   "capabilities": [
     "http"
@@ -27,6 +27,6 @@
     "lh3.googleusercontent.com",
     "yt3.googleusercontent.com"
   ],
-  "entry": "https://github.com/cedrickfavour2000-source/unifiles-youtube-fix/releases/download/v4.0.5/youtube.js",
-  "sha256": "10a279e2139ce551cea43de04980e9b9fca3176f491649f11b80fb3eb0075c81"
+  "entry": "https://github.com/cedrickfavour2000-source/unifiles-youtube-fix/releases/download/v4.0.6/youtube.js",
+  "sha256": "6359f37faafbdc29b767b2b52e12797e12bb83d5c3ce542448dea7741b98bcbe"
 }
